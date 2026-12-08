@@ -1,0 +1,32 @@
+suite,label,key,checkpoint,strength,scheduler,cfg,steps,clip_skip,postprocess
+baseline,Base DDIM,e940e9cef3c1d505,base,0.0,DDIM,7.5,30,,
+baseline,Base EulerA,d3400b5a562583ae,base,0.0,EulerA,7.5,30,,
+baseline,LoRA 1.0 DDIM,22ba60fcc206307a,best,1.0,DDIM,7.5,30,,
+baseline,LoRA 1.0 EulerA,36d71801a2567e12,best,1.0,EulerA,7.5,30,,
+baseline,Optimized LoRA,52d10987b23c512a,best,0.75,EulerA,7.5,30,,
+checkpoint,Step 500,3a7de395357dc065,500,0.75,EulerA,7.5,30,,
+checkpoint,Step 1000,e8a8fb6c22195b0f,1000,0.75,EulerA,7.5,30,,
+checkpoint,Step 1500,7e8522fed9e5c511,1500,0.75,EulerA,7.5,30,,
+checkpoint,Step 2000,dffb3c0bd6508334,2000,0.75,EulerA,7.5,30,,
+checkpoint,Step 2500,52d10987b23c512a,best,0.75,EulerA,7.5,30,,
+strength,0.40,a15c254596438135,best,0.4,EulerA,7.5,30,,
+strength,0.55,33d7a9ca8ccc5124,best,0.55,EulerA,7.5,30,,
+strength,0.70,a7e654b5414ad046,best,0.7,EulerA,7.5,30,,
+strength,0.75,52d10987b23c512a,best,0.75,EulerA,7.5,30,,
+strength,0.80,07c3ced4ea153d09,best,0.8,EulerA,7.5,30,,
+strength,1.00,36d71801a2567e12,best,1.0,EulerA,7.5,30,,
+cfg,3,1d82aae2f677a020,best,0.75,EulerA,3.0,30,,
+cfg,5,bd0688087e4a39fc,best,0.75,EulerA,5.0,30,,
+cfg,7.5,52d10987b23c512a,best,0.75,EulerA,7.5,30,,
+cfg,9,32bf9ee9b48b5b0d,best,0.75,EulerA,9.0,30,,
+steps,20,9becd7c1d6182c69,best,0.75,EulerA,7.5,20,,
+steps,30,52d10987b23c512a,best,0.75,EulerA,7.5,30,,
+steps,60,6a97c1cc60309e39,best,0.75,EulerA,7.5,60,,
+embedding,Final CLIP layer,52d10987b23c512a,best,0.75,EulerA,7.5,30,,
+embedding,Penultimate CLIP layer,4fcc0005b6129e2c,best,0.75,EulerA,7.5,30,1.0,
+postprocess,Raw,52d10987b23c512a,best,0.75,EulerA,7.5,30,,Raw
+postprocess,Nearest,52d10987b23c512a,best,0.75,EulerA,7.5,30,,Nearest
+postprocess,Box,52d10987b23c512a,best,0.75,EulerA,7.5,30,,Box
+postprocess,Box 16 colors,52d10987b23c512a,best,0.75,EulerA,7.5,30,,Box 16 colors
+postprocess,Box 8 colors,52d10987b23c512a,best,0.75,EulerA,7.5,30,,Box 8 colors
+postprocess,Box 5 colors,52d10987b23c512a,best,0.75,EulerA,7.5,30,,Box 5 colors

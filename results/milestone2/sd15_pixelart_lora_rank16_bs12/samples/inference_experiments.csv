@@ -1,0 +1,10 @@
+experiment,setting,path
+CFG,3.0,cfg_3_0.png
+CFG,5.0,cfg_5_0.png
+CFG,7.5,cfg_7_5.png
+CFG,10.0,cfg_10_0.png
+Scheduler,ddim,scheduler_ddim.png
+Scheduler,euler,scheduler_euler.png
+Sampling steps,20,steps_20.png
+Sampling steps,30,steps_30.png
+Sampling steps,50,steps_50.png

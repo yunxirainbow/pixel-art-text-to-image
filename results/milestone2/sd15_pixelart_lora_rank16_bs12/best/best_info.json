@@ -1,0 +1,6 @@
+{
+  "best_step": 2500,
+  "validation_loss": 0.012300134636461735,
+  "model_id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "configuration_hash": "cd85acd5e58b4f1dc7be94cef23b63c262fa2c2f24af75a70c4fab9d72e8750f"
+}

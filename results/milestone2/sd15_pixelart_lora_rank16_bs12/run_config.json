@@ -1,0 +1,20 @@
+{
+  "model_id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "dataset_signature": "11ca81af25ca33e508d65b79e508f01f3decd3abf6496a789e4056e0581c9daa",
+  "split_signature": "a0f960be1c6f362885b2938a2d4b4d7d9d49aafe1425bf2dc536ddb8ed669cb8",
+  "seed": 42,
+  "batch_size": 12,
+  "gradient_accumulation": 2,
+  "max_steps": 2500,
+  "learning_rate": 0.0001,
+  "warmup_steps": 100,
+  "lora_rank": 16,
+  "lora_alpha": 16,
+  "image_size": 512,
+  "precision": "bf16",
+  "use_cached_latents": true,
+  "caption_prefix": "pixel art of ",
+  "train_fraction": 0.9,
+  "validation_fraction": 0.05,
+  "test_fraction": 0.05
+}

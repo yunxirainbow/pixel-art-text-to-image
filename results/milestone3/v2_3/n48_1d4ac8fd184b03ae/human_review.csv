@@ -1,0 +1,11 @@
+id,file_name,prompt,seed,CLIPScore,candidate_group,human_prompt_alignment_1_to_5,human_pixel_art_quality_1_to_5,human_success_or_failure,observations
+47,04_00509.png,pixel art of worn wooden spoon mold,342703921,27.176198959350586,Low CLIPScore,,,,
+7,01_01857.png,pixel art of veil of cobwebs,373399426,27.65129280090332,Low CLIPScore,,,,
+3,01_02032.png,pixel art of pufferfish with pearl,1051802512,28.05766487121582,Low CLIPScore,,,,
+1,04_01115.png,pixel art of mold on rotting fruit,107420369,28.52926254272461,Fixed sample,,,,
+11,05_00429.png,pixel art of citrus juicer,402418010,31.368440628051758,Fixed sample,,,,
+2,16_00567.png,pixel art of mask of desert sand,1181241943,35.005340576171875,Fixed sample,,,,
+0,01_00343.png,pixel art of bed bug,478163327,36.141483306884766,Fixed sample,,,,
+46,05_00575.png,pixel art of smashed hazelnut shell,1242911821,38.458396911621094,High CLIPScore,,,,
+26,04_00618.png,pixel art of plant sprout,924765563,38.70126724243164,High CLIPScore,,,,
+29,01_00316.png,pixel art of Blue Beetle with blue scarab armor and wings,398340369,39.79174041748047,High CLIPScore,,,,

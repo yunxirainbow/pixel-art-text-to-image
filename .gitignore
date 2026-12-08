@@ -23,3 +23,6 @@ desktop.ini
 
 # Word temp files
 ~$*
+
+# Keep the final LoRA weights (12.8 MB) so the demo can be reproduced
+!results/milestone2/sd15_pixelart_lora_rank16_bs12/best/pytorch_lora_weights.safetensors

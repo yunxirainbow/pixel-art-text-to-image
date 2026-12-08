@@ -1,0 +1,156 @@
+﻿task,image_number,short_label,checkpoint,lora_scale,cfg,steps,scheduler,negative_prompt,seed,prompt,reference_filename,individual_png,brightness_mean,near_black_fraction
+1.1,1,base,base,1.0,7.5,30,DDIM,,42,pixel art of frog,,task_1_1_01.png,97.17,0.0684
+1.1,2,step_0500,step_0500,1.0,7.5,30,DDIM,,42,pixel art of frog,,task_1_1_02.png,90.12,0.0021
+1.1,3,step_1000,step_1000,1.0,7.5,30,DDIM,,42,pixel art of frog,,task_1_1_03.png,106.5,0.0345
+1.1,4,step_1500,step_1500,1.0,7.5,30,DDIM,,42,pixel art of frog,,task_1_1_04.png,94.9,0.1454
+1.1,5,step_2000,step_2000,1.0,7.5,30,DDIM,,42,pixel art of frog,,task_1_1_05.png,99.47,0.109
+1.1,6,step_2500,step_2500,1.0,7.5,30,DDIM,,42,pixel art of frog,,task_1_1_06.png,85.54,0.1129
+1.1,7,best,best,1.0,7.5,30,DDIM,,42,pixel art of frog,,task_1_1_07.png,85.54,0.1129
+1.2,1,base,base,1.0,7.5,30,DDIM,,42,pixel art of honey bee,,task_1_2_01.png,102.78,0.178
+1.2,2,step_0500,step_0500,1.0,7.5,30,DDIM,,42,pixel art of honey bee,,task_1_2_02.png,87.22,0.009
+1.2,3,step_1000,step_1000,1.0,7.5,30,DDIM,,42,pixel art of honey bee,,task_1_2_03.png,106.14,0.2378
+1.2,4,step_1500,step_1500,1.0,7.5,30,DDIM,,42,pixel art of honey bee,,task_1_2_04.png,86.91,0.0147
+1.2,5,step_2000,step_2000,1.0,7.5,30,DDIM,,42,pixel art of honey bee,,task_1_2_05.png,87.34,0.018
+1.2,6,step_2500,step_2500,1.0,7.5,30,DDIM,,42,pixel art of honey bee,,task_1_2_06.png,86.11,0.0201
+1.2,7,best,best,1.0,7.5,30,DDIM,,42,pixel art of honey bee,,task_1_2_07.png,86.11,0.0201
+1.3,1,base,base,1.0,7.5,30,DDIM,,42,pixel art of jellyfish,,task_1_3_01.png,106.51,0.0055
+1.3,2,step_0500,step_0500,1.0,7.5,30,DDIM,,42,pixel art of jellyfish,,task_1_3_02.png,100.27,0.011
+1.3,3,step_1000,step_1000,1.0,7.5,30,DDIM,,42,pixel art of jellyfish,,task_1_3_03.png,112.41,0.0008
+1.3,4,step_1500,step_1500,1.0,7.5,30,DDIM,,42,pixel art of jellyfish,,task_1_3_04.png,106.08,0.0394
+1.3,5,step_2000,step_2000,1.0,7.5,30,DDIM,,42,pixel art of jellyfish,,task_1_3_05.png,107.83,0.0329
+1.3,6,step_2500,step_2500,1.0,7.5,30,DDIM,,42,pixel art of jellyfish,,task_1_3_06.png,106.83,0.0596
+1.3,7,best,best,1.0,7.5,30,DDIM,,42,pixel art of jellyfish,,task_1_3_07.png,106.83,0.0596
+1.4,1,base,base,1.0,7.5,30,DDIM,,42,pixel art of pine tree,,task_1_4_01.png,79.56,0.0456
+1.4,2,step_0500,step_0500,1.0,7.5,30,DDIM,,42,pixel art of pine tree,,task_1_4_02.png,87.38,0.0003
+1.4,3,step_1000,step_1000,1.0,7.5,30,DDIM,,42,pixel art of pine tree,,task_1_4_03.png,93.42,0.0002
+1.4,4,step_1500,step_1500,1.0,7.5,30,DDIM,,42,pixel art of pine tree,,task_1_4_04.png,84.24,0.0025
+1.4,5,step_2000,step_2000,1.0,7.5,30,DDIM,,42,pixel art of pine tree,,task_1_4_05.png,88.78,0.057
+1.4,6,step_2500,step_2500,1.0,7.5,30,DDIM,,42,pixel art of pine tree,,task_1_4_06.png,80.37,0.0091
+1.4,7,best,best,1.0,7.5,30,DDIM,,42,pixel art of pine tree,,task_1_4_07.png,80.37,0.0091
+1.5,1,base,base,1.0,7.5,30,DDIM,,42,pixel art of red pepper,,task_1_5_01.png,101.08,0.1031
+1.5,2,step_0500,step_0500,1.0,7.5,30,DDIM,,42,pixel art of red pepper,,task_1_5_02.png,93.69,0.0139
+1.5,3,step_1000,step_1000,1.0,7.5,30,DDIM,,42,pixel art of red pepper,,task_1_5_03.png,92.1,0.0038
+1.5,4,step_1500,step_1500,1.0,7.5,30,DDIM,,42,pixel art of red pepper,,task_1_5_04.png,87.2,0.2426
+1.5,5,step_2000,step_2000,1.0,7.5,30,DDIM,,42,pixel art of red pepper,,task_1_5_05.png,71.65,0.0267
+1.5,6,step_2500,step_2500,1.0,7.5,30,DDIM,,42,pixel art of red pepper,,task_1_5_06.png,71.0,0.0087
+1.5,7,best,best,1.0,7.5,30,DDIM,,42,pixel art of red pepper,,task_1_5_07.png,71.0,0.0087
+2.1,1,lora_scale=0.2,best,0.2,7.5,30,DDIM,,42,pixel art of frog,,task_2_1_01.png,96.27,0.0264
+2.1,2,lora_scale=0.4,best,0.4,7.5,30,DDIM,,42,pixel art of frog,,task_2_1_02.png,96.93,0.0
+2.1,3,lora_scale=0.6,best,0.6,7.5,30,DDIM,,42,pixel art of frog,,task_2_1_03.png,97.48,0.016
+2.1,4,lora_scale=0.8,best,0.8,7.5,30,DDIM,,42,pixel art of frog,,task_2_1_04.png,93.54,0.0184
+2.1,5,lora_scale=1.0,best,1.0,7.5,30,DDIM,,42,pixel art of frog,,task_2_1_05.png,85.54,0.1129
+2.1,6,lora_scale=1.2,best,1.2,7.5,30,DDIM,,42,pixel art of frog,,task_2_1_06.png,85.39,0.1043
+2.2,1,lora_scale=0.2,best,0.2,7.5,30,DDIM,,42,pixel art of honey bee,,task_2_2_01.png,105.72,0.1278
+2.2,2,lora_scale=0.4,best,0.4,7.5,30,DDIM,,42,pixel art of honey bee,,task_2_2_02.png,109.09,0.0551
+2.2,3,lora_scale=0.6,best,0.6,7.5,30,DDIM,,42,pixel art of honey bee,,task_2_2_03.png,86.98,0.0003
+2.2,4,lora_scale=0.8,best,0.8,7.5,30,DDIM,,42,pixel art of honey bee,,task_2_2_04.png,89.0,0.0135
+2.2,5,lora_scale=1.0,best,1.0,7.5,30,DDIM,,42,pixel art of honey bee,,task_2_2_05.png,86.11,0.0201
+2.2,6,lora_scale=1.2,best,1.2,7.5,30,DDIM,,42,pixel art of honey bee,,task_2_2_06.png,79.74,0.0142
+2.3,1,lora_scale=0.2,best,0.2,7.5,30,DDIM,,42,pixel art of jellyfish,,task_2_3_01.png,109.76,0.0023
+2.3,2,lora_scale=0.4,best,0.4,7.5,30,DDIM,,42,pixel art of jellyfish,,task_2_3_02.png,107.66,0.0002
+2.3,3,lora_scale=0.6,best,0.6,7.5,30,DDIM,,42,pixel art of jellyfish,,task_2_3_03.png,104.08,0.0
+2.3,4,lora_scale=0.8,best,0.8,7.5,30,DDIM,,42,pixel art of jellyfish,,task_2_3_04.png,104.66,0.0085
+2.3,5,lora_scale=1.0,best,1.0,7.5,30,DDIM,,42,pixel art of jellyfish,,task_2_3_05.png,106.83,0.0596
+2.3,6,lora_scale=1.2,best,1.2,7.5,30,DDIM,,42,pixel art of jellyfish,,task_2_3_06.png,104.32,0.0441
+2.4,1,lora_scale=0.2,best,0.2,7.5,30,DDIM,,42,pixel art of pine tree,,task_2_4_01.png,76.95,0.0464
+2.4,2,lora_scale=0.4,best,0.4,7.5,30,DDIM,,42,pixel art of pine tree,,task_2_4_02.png,87.87,0.0236
+2.4,3,lora_scale=0.6,best,0.6,7.5,30,DDIM,,42,pixel art of pine tree,,task_2_4_03.png,96.22,0.0082
+2.4,4,lora_scale=0.8,best,0.8,7.5,30,DDIM,,42,pixel art of pine tree,,task_2_4_04.png,98.0,0.0028
+2.4,5,lora_scale=1.0,best,1.0,7.5,30,DDIM,,42,pixel art of pine tree,,task_2_4_05.png,80.37,0.0091
+2.4,6,lora_scale=1.2,best,1.2,7.5,30,DDIM,,42,pixel art of pine tree,,task_2_4_06.png,73.49,0.1056
+2.5,1,lora_scale=0.2,best,0.2,7.5,30,DDIM,,42,pixel art of red pepper,,task_2_5_01.png,93.76,0.0527
+2.5,2,lora_scale=0.4,best,0.4,7.5,30,DDIM,,42,pixel art of red pepper,,task_2_5_02.png,93.77,0.0002
+2.5,3,lora_scale=0.6,best,0.6,7.5,30,DDIM,,42,pixel art of red pepper,,task_2_5_03.png,95.56,0.0055
+2.5,4,lora_scale=0.8,best,0.8,7.5,30,DDIM,,42,pixel art of red pepper,,task_2_5_04.png,86.28,0.0253
+2.5,5,lora_scale=1.0,best,1.0,7.5,30,DDIM,,42,pixel art of red pepper,,task_2_5_05.png,71.0,0.0087
+2.5,6,lora_scale=1.2,best,1.2,7.5,30,DDIM,,42,pixel art of red pepper,,task_2_5_06.png,60.38,0.0036
+3.1,1,cfg=1.0,best,1.0,1.0,30,DDIM,,42,pixel art of frog,,task_3_1_01.png,99.24,0.0
+3.1,2,cfg=3.0,best,1.0,3.0,30,DDIM,,42,pixel art of frog,,task_3_1_02.png,98.3,0.0076
+3.1,3,cfg=5.0,best,1.0,5.0,30,DDIM,,42,pixel art of frog,,task_3_1_03.png,92.15,0.0926
+3.1,4,cfg=7.5,best,1.0,7.5,30,DDIM,,42,pixel art of frog,,task_3_1_04.png,85.54,0.1129
+3.1,5,cfg=10.0,best,1.0,10.0,30,DDIM,,42,pixel art of frog,,task_3_1_05.png,83.58,0.1025
+3.2,1,cfg=1.0,best,1.0,1.0,30,DDIM,,42,pixel art of honey bee,,task_3_2_01.png,100.21,0.0
+3.2,2,cfg=3.0,best,1.0,3.0,30,DDIM,,42,pixel art of honey bee,,task_3_2_02.png,93.34,0.0071
+3.2,3,cfg=5.0,best,1.0,5.0,30,DDIM,,42,pixel art of honey bee,,task_3_2_03.png,88.82,0.0119
+3.2,4,cfg=7.5,best,1.0,7.5,30,DDIM,,42,pixel art of honey bee,,task_3_2_04.png,86.11,0.0201
+3.2,5,cfg=10.0,best,1.0,10.0,30,DDIM,,42,pixel art of honey bee,,task_3_2_05.png,83.98,0.2276
+3.3,1,cfg=1.0,best,1.0,1.0,30,DDIM,,42,pixel art of jellyfish,,task_3_3_01.png,103.06,0.0
+3.3,2,cfg=3.0,best,1.0,3.0,30,DDIM,,42,pixel art of jellyfish,,task_3_3_02.png,102.54,0.0011
+3.3,3,cfg=5.0,best,1.0,5.0,30,DDIM,,42,pixel art of jellyfish,,task_3_3_03.png,104.28,0.0209
+3.3,4,cfg=7.5,best,1.0,7.5,30,DDIM,,42,pixel art of jellyfish,,task_3_3_04.png,106.83,0.0596
+3.3,5,cfg=10.0,best,1.0,10.0,30,DDIM,,42,pixel art of jellyfish,,task_3_3_05.png,105.74,0.1266
+3.4,1,cfg=1.0,best,1.0,1.0,30,DDIM,,42,pixel art of pine tree,,task_3_4_01.png,98.38,0.0
+3.4,2,cfg=3.0,best,1.0,3.0,30,DDIM,,42,pixel art of pine tree,,task_3_4_02.png,93.8,0.0008
+3.4,3,cfg=5.0,best,1.0,5.0,30,DDIM,,42,pixel art of pine tree,,task_3_4_03.png,86.89,0.0022
+3.4,4,cfg=7.5,best,1.0,7.5,30,DDIM,,42,pixel art of pine tree,,task_3_4_04.png,80.37,0.0091
+3.4,5,cfg=10.0,best,1.0,10.0,30,DDIM,,42,pixel art of pine tree,,task_3_4_05.png,72.74,0.0116
+3.5,1,cfg=1.0,best,1.0,1.0,30,DDIM,,42,pixel art of red pepper,,task_3_5_01.png,97.31,0.0
+3.5,2,cfg=3.0,best,1.0,3.0,30,DDIM,,42,pixel art of red pepper,,task_3_5_02.png,94.77,0.0078
+3.5,3,cfg=5.0,best,1.0,5.0,30,DDIM,,42,pixel art of red pepper,,task_3_5_03.png,80.74,0.0042
+3.5,4,cfg=7.5,best,1.0,7.5,30,DDIM,,42,pixel art of red pepper,,task_3_5_04.png,71.0,0.0087
+3.5,5,cfg=10.0,best,1.0,10.0,30,DDIM,,42,pixel art of red pepper,,task_3_5_05.png,68.47,0.0105
+4.1,1,steps=10,best,1.0,7.5,10,DDIM,,42,pixel art of frog,,task_4_1_01.png,102.07,0.0987
+4.1,2,steps=20,best,1.0,7.5,20,DDIM,,42,pixel art of frog,,task_4_1_02.png,88.09,0.1218
+4.1,3,steps=30,best,1.0,7.5,30,DDIM,,42,pixel art of frog,,task_4_1_03.png,85.54,0.1129
+4.1,4,steps=40,best,1.0,7.5,40,DDIM,,42,pixel art of frog,,task_4_1_04.png,75.82,0.1172
+4.1,5,steps=60,best,1.0,7.5,60,DDIM,,42,pixel art of frog,,task_4_1_05.png,96.71,0.1275
+4.2,1,steps=10,best,1.0,7.5,10,DDIM,,42,pixel art of honey bee,,task_4_2_01.png,100.84,0.2202
+4.2,2,steps=20,best,1.0,7.5,20,DDIM,,42,pixel art of honey bee,,task_4_2_02.png,85.12,0.0167
+4.2,3,steps=30,best,1.0,7.5,30,DDIM,,42,pixel art of honey bee,,task_4_2_03.png,86.11,0.0201
+4.2,4,steps=40,best,1.0,7.5,40,DDIM,,42,pixel art of honey bee,,task_4_2_04.png,83.62,0.0258
+4.2,5,steps=60,best,1.0,7.5,60,DDIM,,42,pixel art of honey bee,,task_4_2_05.png,88.52,0.0211
+4.3,1,steps=10,best,1.0,7.5,10,DDIM,,42,pixel art of jellyfish,,task_4_3_01.png,108.59,0.0016
+4.3,2,steps=20,best,1.0,7.5,20,DDIM,,42,pixel art of jellyfish,,task_4_3_02.png,104.45,0.0237
+4.3,3,steps=30,best,1.0,7.5,30,DDIM,,42,pixel art of jellyfish,,task_4_3_03.png,106.83,0.0596
+4.3,4,steps=40,best,1.0,7.5,40,DDIM,,42,pixel art of jellyfish,,task_4_3_04.png,107.25,0.2515
+4.3,5,steps=60,best,1.0,7.5,60,DDIM,,42,pixel art of jellyfish,,task_4_3_05.png,108.14,0.0831
+4.4,1,steps=10,best,1.0,7.5,10,DDIM,,42,pixel art of pine tree,,task_4_4_01.png,97.19,0.0017
+4.4,2,steps=20,best,1.0,7.5,20,DDIM,,42,pixel art of pine tree,,task_4_4_02.png,81.94,0.0012
+4.4,3,steps=30,best,1.0,7.5,30,DDIM,,42,pixel art of pine tree,,task_4_4_03.png,80.37,0.0091
+4.4,4,steps=40,best,1.0,7.5,40,DDIM,,42,pixel art of pine tree,,task_4_4_04.png,70.71,0.005
+4.4,5,steps=60,best,1.0,7.5,60,DDIM,,42,pixel art of pine tree,,task_4_4_05.png,83.55,0.007
+4.5,1,steps=10,best,1.0,7.5,10,DDIM,,42,pixel art of red pepper,,task_4_5_01.png,101.2,0.0853
+4.5,2,steps=20,best,1.0,7.5,20,DDIM,,42,pixel art of red pepper,,task_4_5_02.png,72.18,0.0059
+4.5,3,steps=30,best,1.0,7.5,30,DDIM,,42,pixel art of red pepper,,task_4_5_03.png,71.0,0.0087
+4.5,4,steps=40,best,1.0,7.5,40,DDIM,,42,pixel art of red pepper,,task_4_5_04.png,68.4,0.0099
+4.5,5,steps=60,best,1.0,7.5,60,DDIM,,42,pixel art of red pepper,,task_4_5_05.png,74.73,0.0084
+5.1,1,scheduler=DDIM,best,1.0,7.5,30,DDIM,,42,pixel art of frog,,task_5_1_01.png,85.54,0.1129
+5.1,2,scheduler=Euler,best,1.0,7.5,30,Euler,,42,pixel art of frog,,task_5_1_02.png,67.91,0.0078
+5.1,3,scheduler=EulerA,best,1.0,7.5,30,EulerA,,42,pixel art of frog,,task_5_1_03.png,62.73,0.0124
+5.1,4,scheduler=DPM,best,1.0,7.5,30,DPM,,42,pixel art of frog,,task_5_1_04.png,68.27,0.0108
+5.2,1,scheduler=DDIM,best,1.0,7.5,30,DDIM,,42,pixel art of honey bee,,task_5_2_01.png,86.11,0.0201
+5.2,2,scheduler=Euler,best,1.0,7.5,30,Euler,,42,pixel art of honey bee,,task_5_2_02.png,81.23,0.353
+5.2,3,scheduler=EulerA,best,1.0,7.5,30,EulerA,,42,pixel art of honey bee,,task_5_2_03.png,72.39,0.0181
+5.2,4,scheduler=DPM,best,1.0,7.5,30,DPM,,42,pixel art of honey bee,,task_5_2_04.png,81.2,0.0536
+5.3,1,scheduler=DDIM,best,1.0,7.5,30,DDIM,,42,pixel art of jellyfish,,task_5_3_01.png,106.83,0.0596
+5.3,2,scheduler=Euler,best,1.0,7.5,30,Euler,,42,pixel art of jellyfish,,task_5_3_02.png,105.0,0.392
+5.3,3,scheduler=EulerA,best,1.0,7.5,30,EulerA,,42,pixel art of jellyfish,,task_5_3_03.png,90.88,0.0086
+5.3,4,scheduler=DPM,best,1.0,7.5,30,DPM,,42,pixel art of jellyfish,,task_5_3_04.png,104.14,0.2254
+5.4,1,scheduler=DDIM,best,1.0,7.5,30,DDIM,,42,pixel art of pine tree,,task_5_4_01.png,80.37,0.0091
+5.4,2,scheduler=Euler,best,1.0,7.5,30,Euler,,42,pixel art of pine tree,,task_5_4_02.png,63.38,0.0008
+5.4,3,scheduler=EulerA,best,1.0,7.5,30,EulerA,,42,pixel art of pine tree,,task_5_4_03.png,52.56,0.0141
+5.4,4,scheduler=DPM,best,1.0,7.5,30,DPM,,42,pixel art of pine tree,,task_5_4_04.png,65.67,0.0033
+5.5,1,scheduler=DDIM,best,1.0,7.5,30,DDIM,,42,pixel art of red pepper,,task_5_5_01.png,71.0,0.0087
+5.5,2,scheduler=Euler,best,1.0,7.5,30,Euler,,42,pixel art of red pepper,,task_5_5_02.png,58.77,0.0039
+5.5,3,scheduler=EulerA,best,1.0,7.5,30,EulerA,,42,pixel art of red pepper,,task_5_5_03.png,55.44,0.0007
+5.5,4,scheduler=DPM,best,1.0,7.5,30,DPM,,42,pixel art of red pepper,,task_5_5_04.png,59.62,0.006
+6.1,1,none,best,1.0,7.5,30,DDIM,,42,pixel art of frog,,task_6_1_01.png,85.54,0.1129
+6.1,2,neg#2,best,1.0,7.5,30,DDIM,"realistic, photograph, blurry, smooth shading",42,pixel art of frog,,task_6_1_02.png,83.78,0.1178
+6.1,3,neg#3,best,1.0,7.5,30,DDIM,"gradients, anti-aliasing, soft edges, complex background",42,pixel art of frog,,task_6_1_03.png,81.47,0.1177
+6.1,4,neg#4,best,1.0,7.5,30,DDIM,"photorealistic, 3d, blur, shadows, detailed background, text, watermark",42,pixel art of frog,,task_6_1_04.png,85.95,0.1572
+6.2,1,none,best,1.0,7.5,30,DDIM,,42,pixel art of honey bee,,task_6_2_01.png,86.11,0.0201
+6.2,2,neg#2,best,1.0,7.5,30,DDIM,"realistic, photograph, blurry, smooth shading",42,pixel art of honey bee,,task_6_2_02.png,87.3,0.0194
+6.2,3,neg#3,best,1.0,7.5,30,DDIM,"gradients, anti-aliasing, soft edges, complex background",42,pixel art of honey bee,,task_6_2_03.png,93.07,0.0349
+6.2,4,neg#4,best,1.0,7.5,30,DDIM,"photorealistic, 3d, blur, shadows, detailed background, text, watermark",42,pixel art of honey bee,,task_6_2_04.png,98.13,0.3719
+6.3,1,none,best,1.0,7.5,30,DDIM,,42,pixel art of jellyfish,,task_6_3_01.png,106.83,0.0596
+6.3,2,neg#2,best,1.0,7.5,30,DDIM,"realistic, photograph, blurry, smooth shading",42,pixel art of jellyfish,,task_6_3_02.png,101.47,0.0266
+6.3,3,neg#3,best,1.0,7.5,30,DDIM,"gradients, anti-aliasing, soft edges, complex background",42,pixel art of jellyfish,,task_6_3_03.png,104.99,0.1797
+6.3,4,neg#4,best,1.0,7.5,30,DDIM,"photorealistic, 3d, blur, shadows, detailed background, text, watermark",42,pixel art of jellyfish,,task_6_3_04.png,103.47,0.041
+6.4,1,none,best,1.0,7.5,30,DDIM,,42,pixel art of pine tree,,task_6_4_01.png,80.37,0.0091
+6.4,2,neg#2,best,1.0,7.5,30,DDIM,"realistic, photograph, blurry, smooth shading",42,pixel art of pine tree,,task_6_4_02.png,79.51,0.0014
+6.4,3,neg#3,best,1.0,7.5,30,DDIM,"gradients, anti-aliasing, soft edges, complex background",42,pixel art of pine tree,,task_6_4_03.png,80.08,0.0067
+6.4,4,neg#4,best,1.0,7.5,30,DDIM,"photorealistic, 3d, blur, shadows, detailed background, text, watermark",42,pixel art of pine tree,,task_6_4_04.png,82.31,0.0017
+6.5,1,none,best,1.0,7.5,30,DDIM,,42,pixel art of red pepper,,task_6_5_01.png,71.0,0.0087
+6.5,2,neg#2,best,1.0,7.5,30,DDIM,"realistic, photograph, blurry, smooth shading",42,pixel art of red pepper,,task_6_5_02.png,72.55,0.0093
+6.5,3,neg#3,best,1.0,7.5,30,DDIM,"gradients, anti-aliasing, soft edges, complex background",42,pixel art of red pepper,,task_6_5_03.png,77.05,0.0105
+6.5,4,neg#4,best,1.0,7.5,30,DDIM,"photorealistic, 3d, blur, shadows, detailed background, text, watermark",42,pixel art of red pepper,,task_6_5_04.png,85.67,0.222
