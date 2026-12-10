@@ -26,6 +26,8 @@ All numbers below use 48 held-out test prompts, the Euler Ancestral sampler, gui
 | LoRA, strength 1.0 | 105.04 | 1.956 | 33.13 |
 | LoRA, strength 0.75 | 124.04 | 1.945 | 33.50 |
 
+![Base model and our model on unseen prompts](results/gallery/fig_base_vs_ours.png)
+
 LoRA fine-tuning lowers FID by about 68 percent. Inception Score goes down, but real pixel art also has a low Inception Score, so this metric does not fit our task well. The full analysis is in `docs/IE7615_P2_Milestone3_Report.pdf`.
 
 Final settings we recommend for generation.
@@ -77,6 +79,7 @@ Main result folders.
 - `results/milestone2/sd15_pixelart_lora_rank16_bs12/` has the training config, `training_log.csv`, `training_loss.png`, sample images and the final LoRA weights in `best/`.
 - `results/milestone2_test_v2_1/` and `results/milestone2_test_v2_2/` have the comparison grids from the two rounds of inference tests.
 - `results/milestone3/v2_3/n48_1d4ac8fd184b03ae/` has the metric tables, plots and visual comparisons from Milestone 3.
+- `results/gallery/` has our demo results on 20 unseen prompts, including prompts outside our training categories and failure cases. See its README for notes on every prompt.
 
 ## How to run the demo
 
