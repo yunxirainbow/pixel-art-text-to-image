@@ -86,7 +86,10 @@ Main result folders.
 1. Open `notebooks/IE7615_P2_Demo.ipynb` in Google Colab and choose a GPU runtime.
 2. Put the `results/milestone2/sd15_pixelart_lora_rank16_bs12/` folder in your Google Drive, and change `PROJECT_DIR` in Task 3 to the project folder that contains `results/`.
 3. Run all cells. The first run downloads Stable Diffusion 1.5, which takes a few minutes.
-4. Type one prompt per line, for example "pixel art of a cat", and click Generate.
+4. Use either interface. Task 10 prints a public Gradio link that opens the demo as a web page in a new tab. Task 7 shows a simpler interface inside the notebook.
+5. Type one prompt per line, for example "pixel art of a cat", and click Generate. In the web page, "pixel art of" is added for you if you leave it out.
+
+Each prompt gives three images with the same seed. The first comes from the base model with LoRA turned off, the second is our 512 by 512 output, and the third is the final 24 by 24 sprite. Every prompt uses the seed set in the interface, so the same prompt and settings always give the same image, no matter which line it is on.
 
 The other notebooks also expect the project folder in Google Drive. Training was run on an A100 GPU and took about 35 minutes. The evaluation ran on an L4 GPU.
 
