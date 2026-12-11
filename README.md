@@ -3,6 +3,8 @@
 IE 7615 Deep Learning for AI, Generative Project, Fall 2026
 Study Group 6: Bingyan Zhu, Muhan Li, Ruoxi Chen
 
+Final report: [docs/IE7615_P2_Final_Report.pdf](docs/IE7615_P2_Final_Report.pdf). Presentation slides: [docs/IE7615_P2_Final_Presentation.pdf](docs/IE7615_P2_Final_Presentation.pdf).
+
 ## Goal
 
 General text-to-image models are good at photos and paintings, but they often fail at real pixel art. Their outputs have uneven pixel grids, blurry edges and too many colors. In this project we fine-tune Stable Diffusion 1.5 with LoRA on a pixel art dataset, so that a short text prompt becomes a clean pixel art sprite.
@@ -79,7 +81,7 @@ Main result folders.
 - `results/milestone2/sd15_pixelart_lora_rank16_bs12/` has the training config, `training_log.csv`, `training_loss.png`, sample images and the final LoRA weights in `best/`.
 - `results/milestone2_test_v2_1/` and `results/milestone2_test_v2_2/` have the comparison grids from the two rounds of inference tests.
 - `results/milestone3/v2_3/n48_1d4ac8fd184b03ae/` has the metric tables, plots and visual comparisons from Milestone 3.
-- `results/gallery/` has our demo results on 20 unseen prompts, including prompts outside our training categories and failure cases. See its README for notes on every prompt.
+- `results/gallery/` has our demo results on 20 unseen prompts, including prompts outside our training categories and failure cases. See its README for notes on every prompt. `results/gallery/live_demo/` has the prompts the audience gave us during the live demo.
 
 ## How to run the demo
 
