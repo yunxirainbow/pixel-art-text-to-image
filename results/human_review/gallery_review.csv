@@ -1,0 +1,21 @@
+prompt,category,verdict,note
+bird,animals,works,"clean outline, few colors"
+snail,animals,works,shell and antennae are clear
+donut,food and drink,works,clean round shape
+grapes,food and drink,works,"clean shapes, simple colors"
+flower,plants and fungi,works,"symmetric daisy, very clean"
+rabbit,animals,works,clear side view
+cat,animals,works,"clear face, few colors"
+strawberry,food and drink,works,clear shape and color
+mushroom,plants and fungi,partly,"shape is clear, background is noisy"
+dog,animals,partly,looks more like a fox
+dinosaur,animals,partly,only the head and half the body
+volcano,nature and landscapes,partly,a blue mountain with no lava
+car,not in training data,works,clean car shape
+house,not in training data,works,"roof, walls and grass are clear"
+sword,not in training data,partly,"blade is there, background is busy"
+robot,not in training data,breaks,unclear figure
+snake,animals,breaks,"messy shapes, the base model drew a better snake"
+fish,animals,breaks,turned into a blue blob
+leaf,plants and fungi,breaks,too many scattered blocks
+watermelon,food and drink,partly,"pixel style is right, colors are wrong"

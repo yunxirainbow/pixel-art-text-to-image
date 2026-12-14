@@ -43,7 +43,7 @@ Final settings we recommend for generation.
 | Sampling steps | 30 |
 | Text embedding | final CLIP layer |
 | Negative prompt | none |
-| 24 by 24 postprocessing | Nearest or Box, no color reduction |
+| 24 by 24 postprocessing | Nearest, or Box with a 5-color cap (plain Box mixes in-between colors) |
 
 ## Dataset
 
@@ -82,6 +82,7 @@ Main result folders.
 - `results/milestone2_test_v2_1/` and `results/milestone2_test_v2_2/` have the comparison grids from the two rounds of inference tests.
 - `results/milestone3/v2_3/n48_1d4ac8fd184b03ae/` has the metric tables, plots and visual comparisons from Milestone 3.
 - `results/gallery/` has our demo results on 20 unseen prompts, including prompts outside our training categories and failure cases. See its README for notes on every prompt. `results/gallery/live_demo/` has the prompts the audience gave us during the live demo.
+- `results/human_review/` records where our visual judgements were made and what was written down. `gallery_review.csv` is the verdict for each of the 20 gallery prompts.
 
 ## How to run the demo
 
@@ -94,6 +95,12 @@ Main result folders.
 Each prompt gives three images with the same seed. The first comes from the base model with LoRA turned off, the second is our 512 by 512 output, and the third is the final 24 by 24 sprite. Every prompt uses the seed set in the interface, so the same prompt and settings always give the same image, no matter which line it is on.
 
 The other notebooks also expect the project folder in Google Drive. Training was run on an A100 GPU and took about 35 minutes. The evaluation ran on an L4 GPU.
+
+## Human review and released weights
+
+Our setting choices rest on looking at images. The records are the 30 comparison grids and 155 images in `results/milestone2_test_v2_1/`, the 35 grids and 300 images in `results/milestone2_test_v2_2/`, and the per-prompt verdicts in `results/gallery/README.md` (also as `results/human_review/gallery_review.csv`). We did not keep a numeric score sheet for the 48 test prompts, and no independent raters were involved. See `results/human_review/README.md`.
+
+We release the final LoRA weights only (`results/milestone2/sd15_pixelart_lora_rank16_bs12/best/`, step 2,500). The checkpoint comparison used the intermediate saves from the same run; re-running training for 2,500 steps, about 35 minutes on one A100, regenerates them.
 
 ## Limitations
 
@@ -108,4 +115,4 @@ The other notebooks also expect the project folder in Google Drive. Training was
 - [x] Milestone 1. Project setup, dataset choice and baseline prompt tests
 - [x] Milestone 2. Text encoder and diffusion model integration, first fine-tuned results
 - [x] Milestone 3. Evaluation with FID, Inception Score, CLIP Score and parameter studies
-- [ ] Milestone 4. Final report, results gallery and presentation
+- [x] Milestone 4. Final report, results gallery and presentation
